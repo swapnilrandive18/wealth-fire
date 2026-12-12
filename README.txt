@@ -1,9 +1,12 @@
-WEALTH & FIRE TRACKER - HOME-SCREEN APP (PWA)  -  version 8
+WEALTH & FIRE TRACKER - HOME-SCREEN APP (PWA)  -  version 10
 ============================================================
 
 WHAT CHANGED IN THIS VERSION
+  - Redesign + reorganisation: new Home (hero net-worth card with trend line, progress rings, checklist + milestones side by side, portfolio bars vs target, trend chart switcher).
+  - Every tab has a clear title; Health check grouped into Retirement & savings / Protection & debt / Portfolio & goals.
+  - Portfolio tab now has: Allocation | Invest plan | Stocks & funds (holdings entry moved here). Settings: Appearance and Backup moved to the bottom.
   - Home: ONE clear headline (retire at X: funded / runs out at age Y / earliest age / extra saving needed); alerts merged into the 'This month' checklist.
-  - Update > Spending: monthly expense log by category, compared with your plan, with a one-tap 'set yearly living expenses'.
+  - Monthly expense entry REMOVED. Your yearly living expenses (Settings) is the only expense input; the app estimates your real spending automatically from how your corpus grows (Plan > Health check).
   - Update > Holdings: new months are PRE-FILLED from last month (EPF/NPS add your monthly amount; loan drops by one EMI). Only edit what moved; slow-moving items are collapsed.
   - FIX: monthly investment amount was understated when the first financial year is partly over (it now divides correctly).
   - Simplified to 4 tabs (Home, Update, Plan, Portfolio); Settings is the gear icon at top right.
@@ -42,4 +45,4 @@ KEEP YOUR DATA SAFE
   Data lives only inside the app on your phone. Use Settings > Export backup regularly and keep the file in iCloud Drive.
 
 FUTURE UPDATES
-  After changing files, edit sw.js and bump "wealth-v8" to "wealth-v9" so phones pick up the new version.
+  After changing files, edit sw.js and bump "wealth-v10" to "wealth-v11" so phones pick up the new version.
